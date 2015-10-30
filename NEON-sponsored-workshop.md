@@ -26,12 +26,12 @@ analyses at varying spatial scales.
 ## Workshop Organizers
 
 
--Lindsay Powers; HDF; metadata, data management
--Ellen Denny; NPN; NPN metadata, crossworks, euro liaison
-Rob Guralnick; UF; scientific questions, analyses
-John Deck; UC Berkeley; mappings, triple store/database, data queries
-Christine Laney; NEON; metadata, ontologies
-Ramona Walls; iPlant; ontologies, mappings, HPC workflows
-Alyssa Rosemartin; NPN; coordinating NPN side, has passed off to Ellen Denny
-Hank Loescher; NEON; Overall coordination from NEON, communication
+*Lindsay Powers; HDF; metadata, data management
+*Ellen Denny; NPN; NPN metadata, crossworks, euro liaison
+*Rob Guralnick; UF; scientific questions, analyses
+*John Deck; UC Berkeley; mappings, triple store/database, data queries
+*Christine Laney; NEON; metadata, ontologies
+*Ramona Walls; iPlant; ontologies, mappings, HPC workflows
+*Alyssa Rosemartin; NPN; coordinating NPN side, has passed off to Ellen Denny
+*Hank Loescher; NEON; Overall coordination from NEON, communication
 
