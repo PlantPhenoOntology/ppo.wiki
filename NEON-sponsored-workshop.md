@@ -26,8 +26,8 @@ analyses at varying spatial scales.
 ## Workshop Organizers
 
 
-Lindsay Powers; HDF; metadata, data management
-Ellen Denny; NPN; NPN metadata, crossworks, euro liaison
+-Lindsay Powers; HDF; metadata, data management
+-Ellen Denny; NPN; NPN metadata, crossworks, euro liaison
 Rob Guralnick; UF; scientific questions, analyses
 John Deck; UC Berkeley; mappings, triple store/database, data queries
 Christine Laney; NEON; metadata, ontologies
