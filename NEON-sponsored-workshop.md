@@ -35,3 +35,21 @@ analyses at varying spatial scales.
 * Alyssa Rosemartin; NPN; coordinating NPN side, has passed off to Ellen Denny
 * Hank Loescher; NEON; Overall coordination from NEON, communication
 
+
+## Meeting participants
+Kjell Bolmgren -Pan European Phenology Network  
+John Deck - U.C. Berkeley  
+Ellen Denny - NPN  
+Sarah Elmendorf - NEON  
+Andrew Richardson - Harvard U.  
+Katie Jones - NEON  
+Christine Laney - NEON  
+Amanda Gallinat - Boston University  
+Rob Guralnick - U. of Florida   
+Lindsay Powers - HDF  
+Katelin Stanley - Florida State U.  
+Kaitlin Stack-Whitney - U. Wisconson Madison  
+Ramona Walls - iPlant/U. of Arizona  
+Jenn Yost - Cal Polytechnic U./Humbolt Herbarium  
+
+
