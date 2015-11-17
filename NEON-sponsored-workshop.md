@@ -52,4 +52,10 @@ Kaitlin Stack-Whitney - U. Wisconson Madison
 Ramona Walls - iPlant/U. of Arizona  
 Jenn Yost - Cal Polytechnic U./Humbolt Herbarium  
 
+### Remote participants
+Austin Mast  
+Mark Schildhauer  
+Cyrille Violle  
+
+
 
