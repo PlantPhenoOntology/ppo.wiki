@@ -32,7 +32,7 @@ analyses at varying spatial scales.
 * John Deck; UC Berkeley; mappings, triple store/database, data queries
 * Ellen Denny; NPN; NPN metadata, crossworks, euro liaison
 * Christine Laney; NEON; metadata, ontologies
-* Lindsay Powers; HDF; metadata, data management
+* Lindsay Powers; The HDF Group; metadata, data management
 * Alyssa Rosemartin; NPN; coordinating NPN side (has passed off to Ellen Denny)
 
 
@@ -46,7 +46,7 @@ Katie Jones - NEON
 Christine Laney - NEON  
 Amanda Gallinat - Boston University  
 Rob Guralnick - U. of Florida   
-Lindsay Powers - HDF  
+Lindsay Powers - The HDF Group  
 Katelin Stanley - Florida State U.  
 Kaitlin Stack-Whitney - U. Wisconson Madison  
 Ramona Walls - iPlant/U. of Arizona  
@@ -56,6 +56,7 @@ Jenn Yost - Cal Polytechnic U./Humbolt Herbarium
 Austin Mast  
 Mark Schildhauer  
 Cyrille Violle  
+Francisco Bonet  
 
 
 
