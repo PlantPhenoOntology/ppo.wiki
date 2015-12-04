@@ -27,7 +27,7 @@ analyses at varying spatial scales.
 
 ## Workshop Organizers
 
-* Rob Guralnick; UF; scientific questions, analyses
+* Rob Guralnick; UF; scientific questions, analyses, ontologies
 * Ramona Walls; iPlant; ontologies, mappings, HPC workflows
 * John Deck; UC Berkeley; mappings, triple store/database, data queries
 * Ellen Denny; NPN; NPN metadata, crossworks, euro liaison
