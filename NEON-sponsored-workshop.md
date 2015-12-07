@@ -60,5 +60,14 @@ Francisco Bonet
 James Macklin  
 Joel Sachs  
 
+## Workshop Outcomes
+First version of Plant Phenology Ontology  
+Prototype datasets, represented as RDF triples and placed in a publically available triplestore hosted by the iPlant Collaborative 
+Prototype semantically enabled phenology and trait datastore that greatly simplifies the ability to query and deliver model-ready data to data consumers.   
+Publication for the ontology and ontology-based dataset 
+? Publication for analysis  
+A plug-and-play HPC workflow that can run on different resources. (Docker?)  
+Follow up at iDigBio standards workshop in March  
+
 
 
