@@ -41,12 +41,14 @@ Kjell Bolmgren -Pan European Phenology Network
 John Deck - U.C. Berkeley  
 Ellen Denny - NPN  
 Sarah Elmendorf - NEON  
-Andrew Richardson - Harvard U.  
 Katie Jones - NEON  
 Christine Laney - NEON  
 Amanda Gallinat - Boston University  
 Rob Guralnick - U. of Florida   
+Brian W. Miller - North Central Climate Science Center
+Jeff Morisette - North Central Climate Science Center
 Lindsay Powers - The HDF Group  
+Andrew Richardson - Harvard U.  
 Katelin Stanley - Florida State U.  
 Kaitlin Stack-Whitney - U. Wisconson Madison  
 Ramona Walls - iPlant/U. of Arizona  
