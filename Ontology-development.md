@@ -52,5 +52,5 @@ $ bin/csv_to_owl.py -h
 
 to see documentation for the program's command-line interface.
 
-To use `make`, see the detailed instructions for [building the PPO](building_the_ppo.md).
+To use `make`, see the detailed instructions for [building the PPO](Building-the-PPO).
 
