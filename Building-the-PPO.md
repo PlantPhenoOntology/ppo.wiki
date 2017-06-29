@@ -23,12 +23,12 @@ $ ontopilot make ont --reason
 
 If you want to generate a version of the PPO with merged imports, run
 ```
-$ ontopilot make ont --merge
+$ ontopilot make ont --merge_imports
 ```
 
 If you want to generate a reasoned version of the PPO with merged imports, run
 ```
-$ ontopilot make ont --reason --merge
+$ ontopilot make ont --reason --merge_imports
 ```
 
 
