@@ -8,5 +8,5 @@ The files in `src/imports` define which terms the PPO imports from other ontolog
 2. Create a CSV or spreadsheet file for the source ontology (if it does not already exist).  The file name must match the name provided in `imported_ontologies.csv`.
 3. Add the terms to import to the CSV/spreadsheet file for the source ontology.
 
-See [the ontobuilder documentation](https://github.com/stuckyb/ontobuilder/wiki/Managing-imports) for detailed information about the source files and how they should be structured.
+See [the OntoPilot documentation](https://github.com/stuckyb/ontopilot/wiki/Managing-imports) for detailed information about the source files and how they should be structured.
 
