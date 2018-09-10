@@ -15,3 +15,5 @@ The steps to create a new release are as follows.
 
 3. Create the release tag.  This can be done from the command line, but it is probably easiest to [do it from GitHub](https://help.github.com/articles/creating-releases/) since GitHub's interface will generate both the git tag and an endpoint for downloading the released version.  To conform with standard git practice, the tag name should begin with "v"; e.g., "v0.1.0".
 
+4. Update the PURLs at https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/ppo.yml. Edit the YAML file then do a pull request.
+
